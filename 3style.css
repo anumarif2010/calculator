@@ -1,0 +1,41 @@
+
+body{
+    background-color: black;
+}
+#container{
+    width: 1000px;
+    height: 550px;
+    background-image:linear-gradient(red,orange,yellow,blue,black);
+    margin: 20px auto;
+
+}
+#calculator{
+    width: 320px;
+    height: 520px;
+    background-color: aquamarine;
+    margin: 0 auto;
+    top: 20px;
+    position: relative;
+    border-radius: 5px;
+
+}
+#keyboard{
+    height: 400px;
+}
+.operator,.num,.empty{
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    border-radius: 50%;
+    float: left;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+.num,.operator{
+    cursor: pointer;
+}
+.num:active,.operator:active{
+    background-color:burlywood;
+    font-size: 20px;
+}
